@@ -22,19 +22,20 @@
     "url": "$SITE_2",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "llm-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.96%",
-    "time": 842,
-    "timeDay": 869,
-    "timeWeek": 826,
-    "timeMonth": 842,
-    "timeYear": 842,
+    "time": 819,
+    "timeDay": 480,
+    "timeWeek": 734,
+    "timeMonth": 819,
+    "timeYear": 819,
     "dailyMinutesDown": {
-      "2026-12-09": 14
+      "2026-12-09": 14,
+      "2026-12-30": 1
     }
   },
   {
@@ -60,18 +61,20 @@
     "url": "$SITE_4",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "kidpech-api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 801,
-    "timeDay": 930,
-    "timeWeek": 725,
-    "timeMonth": 801,
-    "timeYear": 801,
-    "dailyMinutesDown": {}
+    "time": 778,
+    "timeDay": 498,
+    "timeWeek": 642,
+    "timeMonth": 778,
+    "timeYear": 778,
+    "dailyMinutesDown": {
+      "2026-12-30": 0
+    }
   },
   {
     "name": "ปฏิทินทีม",
@@ -96,19 +99,20 @@
     "url": "$SITE_6",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "office",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.96%",
-    "time": 1570,
-    "timeDay": 1705,
-    "timeWeek": 1559,
-    "timeMonth": 1570,
-    "timeYear": 1570,
+    "time": 1525,
+    "timeDay": 884,
+    "timeWeek": 1372,
+    "timeMonth": 1525,
+    "timeYear": 1525,
     "dailyMinutesDown": {
-      "2026-12-09": 14
+      "2026-12-09": 14,
+      "2026-12-30": 0
     }
   },
   {
