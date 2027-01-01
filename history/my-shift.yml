@@ -1,7 +1,7 @@
 url: $SITE_7
-status: up
-code: 200
-responseTime: 789
-lastUpdated: 2026-12-31T23:08:52.753Z
+status: down
+code: 530
+responseTime: 214
+lastUpdated: 2027-01-01T14:05:52.626Z
 startTime: 2026-12-02T01:02:27.813Z
 generator: Upptime <https://github.com/upptime/upptime>
