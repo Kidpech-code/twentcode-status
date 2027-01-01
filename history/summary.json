@@ -22,20 +22,21 @@
     "url": "$SITE_2",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "llm-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.91%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.75%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.74%",
     "uptimeMonth": "99.91%",
     "uptimeYear": "99.91%",
-    "time": 819,
-    "timeDay": 870,
-    "timeWeek": 765,
-    "timeMonth": 819,
-    "timeYear": 819,
+    "time": 813,
+    "timeDay": 723,
+    "timeWeek": 746,
+    "timeMonth": 813,
+    "timeYear": 813,
     "dailyMinutesDown": {
       "2026-12-09": 14,
-      "2026-12-30": 25
+      "2026-12-30": 25,
+      "2027-01-01": 1
     }
   },
   {
@@ -61,19 +62,20 @@
     "url": "$SITE_4",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "kidpech-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.94%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.96%",
     "uptimeWeek": "99.75%",
     "uptimeMonth": "99.94%",
     "uptimeYear": "99.94%",
-    "time": 777,
-    "timeDay": 849,
-    "timeWeek": 680,
-    "timeMonth": 777,
-    "timeYear": 777,
+    "time": 770,
+    "timeDay": 699,
+    "timeWeek": 667,
+    "timeMonth": 770,
+    "timeYear": 770,
     "dailyMinutesDown": {
-      "2026-12-30": 25
+      "2026-12-30": 25,
+      "2027-01-01": 1
     }
   },
   {
@@ -120,18 +122,20 @@
     "url": "$SITE_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "my-shift",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 855,
-    "timeDay": 789,
-    "timeWeek": 830,
-    "timeMonth": 855,
-    "timeYear": 855,
-    "dailyMinutesDown": {}
+    "time": 836,
+    "timeDay": 502,
+    "timeWeek": 753,
+    "timeMonth": 836,
+    "timeYear": 836,
+    "dailyMinutesDown": {
+      "2027-01-01": 0
+    }
   },
   {
     "name": "twentcode.com",
